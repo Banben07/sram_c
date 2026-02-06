@@ -1,0 +1,30 @@
+Design
+	Design Connection Mode: LWD
+	Design Agent PID: 38140
+	Design/LWD Path: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn
+	Design Database: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/debug_db_design
+Host Info
+	Hostname: ubuntu
+	Verisium Debug PID: 37995
+	OS Version: 6.8.0-64-generic
+	OS Architecture: amd64
+	Scripting Port: 45651
+Databases
+	Flow Database: /home/sakamoto/sram/SmartLogWaves.db
+	Log Database: /home/sakamoto/sram/SmartLogWaves.db
+	SHM Database: /home/sakamoto/sram/SmartLogWaves.db/SmartLogWaves.shm
+Versions
+	xcelium version: 23.09-s007
+	lwd/snapshot version: 23.09-s007
+	Verisium Debug Version: 23.09.001-s
+Invocation command: /opt/cadence/verisiumdebug23.09/tools/bin/indago   -db SmartLogWaves.db
+Log Files
+	verisium_debug_karaf log: /home/sakamoto/sram/verisium_debug_logs/verisium_debug_karaf.log
+	cdns_vwdbr log: /home/sakamoto/sram/verisium_debug_logs/cdns_vwdbr.log
+	verisium_debug_lwd log: /home/sakamoto/sram/verisium_debug_logs/verisium_debug_lwd.log
+	ida log: /home/sakamoto/sram/verisium_debug_logs/ida.log
+	verisium_debug log: /home/sakamoto/sram/verisium_debug_logs/verisium_debug.log
+	restore log: /home/sakamoto/sram/verisium_debug_logs/restore.log
+	perf log: /home/sakamoto/sram/verisium_debug_logs/perf.log
+Session Recording Time: Mon Jul 28 21:27:19 2025
+

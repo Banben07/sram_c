@@ -1,0 +1,370 @@
+Picked up _JAVA_OPTIONS:  -XX:+ExitOnOutOfMemoryError -XX:OnOutOfMemoryError="touch /home/sakamoto/sram/verisium_debug_logs/out_of_memory_error" 
+CompilerOracle: exclude javax/swing/text/GlyphView.getBreakSpot
+Loading libdac.so from /opt/cadence/verisiumdebug23.09/tools/lib/64bit/libdac.so
+in 'JDACTBDataProvider::openDBInner', dbPath = /home/sakamoto/sram/SmartLogWaves.db/SmartLogWaves.shm, getExplicitLwdFlag() = null
+
+
+**** found lwd dir to be: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.d/cds.lib
+
+in 'SimConnect::loadSnapshotHelper', 'dbH' represents 'SmartLogWaves' db, 'lwdDbH' represents 'SmartLogWaves' db, PPEAttributes were fetched from 'SmartLogWaves' db. PPEAttributes values:
+    isAutofetch = false
+    isPersistentSources = false
+    isXprop = false
+    cdslib = /home/sakamoto/sram/xcelium.d/run.d/cds.lib
+    snapshot = worklib.top_tb:v
+    workdir = /home/sakamoto/sram
+    xceliumDir = /home/sakamoto/sram/xcelium.d
+    rundDir = /home/sakamoto/sram/xcelium.d/run.d
+    bits = 64
+    cds_implicit_tmpdir = 
+    cds_alternate_tmpdir = 
+    du_agent = 
+    lwddir = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+    cds_alternate_cdslib = 
+    elab_options = -CDSLIB ./xcelium.d/run.lnx8664.23.09.d/cds.lib -HDLVAR ./xcelium.d/run.lnx8664.23.09.d/hdl.var -WORK worklib -ERROR 15 -TIMESCALE 1ns/1ps -MESSAGES -ACCESS +r -LWDGEN worklib.top_tb:v worklib.OBUF:v worklib.ODDR:v
+    found = true
+    nclsRun = false
+    includeCdslib = true
+    nclsOpts =  -snapshot -cdslib /home/sakamoto/sram/xcelium.d/run.d/cds.lib -64
+    isMceMode = false
+    isMceInvolved = false
+    mceLshmDbPath = 
+    lowPowerInformationAvailable = false
+    hasLshmFile = false
+    workdirIsDirectory = true
+    hasOverlayRelatedInformation = true
+    cds_implicit_tmplib = worklib
+    cds_other_implicit_tmplibs = 
+
+in 'SimConnect::generateDuAgentCommand', cmd = [/opt/cadence/verisiumdebug23.09/tools.lnx86/simvision/bin/64bit/cds-avs-du-agent, -nocopyright, -nowarn, DLNOCL, -xlm_install_root, /opt/cadence/xceliummain23.09, -cdslib, /home/sakamoto/sram/xcelium.d/run.d/cds.lib, -cds_implicit_tmplib, worklib, -lwddir, /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db, -cellname, top_tb, -64]
+in 'SimConnect::execDuAgent_usingPreEstablishedServiceConnection', duAgent process pid = 38140
+
+
+in 'SimConnect::simControlConnectWithPreEstablishedConnection' overlay db = SmartLogWaves, overlayH = 9, is valid = true, operation = dapOpenOverlay, duFilename = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, isLiveSim = false
+
+Dump DB Order:
+Strap design: SmartLogWaves #9
+ --> SmartLogWaves, path = /home/sakamoto/sram/SmartLogWaves.db/SmartLogWaves.shm/SmartLogWaves.dsn, type = 4, #16
+ --> /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, path = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, type = 4, #17
+
+End of dump DB Order
+
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.lnx8664.23.09.d/cds.lib
+
+
+
+**** Lwd path was derived from given DB. Loading lwd file from: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+Dump DB Order:
+Strap design: SmartLogWaves #9
+ --> SmartLogWaves, path = /home/sakamoto/sram/SmartLogWaves.db/SmartLogWaves.shm/SmartLogWaves.dsn, type = 4, #16
+ --> /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, path = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, type = 4, #17
+
+End of dump DB Order
+
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.lnx8664.23.09.d/cds.lib
+
+
+
+**** Lwd path was derived from given DB. Loading lwd file from: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+### Excluding compile: javax.swing.text.GlyphView::getBreakSpot
+in 'JDACTBDataProvider::notifyLiveConnectionDB', sessionId = shell
+
+
+
+
+
+
+**** found lwd dir to be: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.d/cds.lib
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.lnx8664.23.09.d/cds.lib
+
+
+
+**** Lwd path was derived from given DB. Loading lwd file from: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+
+**** found lwd dir to be: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.d/cds.lib
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.lnx8664.23.09.d/cds.lib
+
+
+
+**** Lwd path was derived from given DB. Loading lwd file from: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.err_cnt" at 27000345000(0) 
+DT_MESSAGE ruled out RHS != LHS "err_cnt <= 0" 
+DT_MESSAGE ruled out RHS != LHS "err_cnt <= 0" 
+DT_MESSAGE add value match "err_cnt <= err_cnt + 1" 
+DT_MESSAGE add value match "err_cnt <= err_cnt + 1" 
+DT_MESSAGE keep relevance changed "err_cnt <= err_cnt + 1" 
+DT_MESSAGE keep relevance changed "err_cnt <= err_cnt + 1" 
+DT_WARNING reverting to old algorithm 2 drivers 
+DT_MESSAGE probability adjusted 0.990000 "err_cnt <= err_cnt + 1" 
+DT_MESSAGE probability adjusted 0.000000 "err_cnt <= err_cnt + 1" 
+
+
+
+DT_MESSAGE starting DT for "top_tb.uut.err_cnt" at 27000345000(0) 
+DT_MESSAGE ruled out RHS != LHS "err_cnt <= 0" 
+DT_MESSAGE ruled out RHS != LHS "err_cnt <= 0" 
+DT_MESSAGE add value match "err_cnt <= err_cnt + 1" 
+DT_MESSAGE add value match "err_cnt <= err_cnt + 1" 
+DT_MESSAGE keep relevance changed "err_cnt <= err_cnt + 1" 
+DT_MESSAGE keep relevance changed "err_cnt <= err_cnt + 1" 
+DT_WARNING reverting to old algorithm 2 drivers 
+DT_MESSAGE probability adjusted 0.990000 "err_cnt <= err_cnt + 1" 
+DT_MESSAGE probability adjusted 0.000000 "err_cnt <= err_cnt + 1" 
+
+DT_MESSAGE starting DT for "top_tb.uut.sram_ce0_n" at 54000235000(0) 
+DT_MESSAGE ruled out RHS != LHS "sram_ce0_n <= 'b1" 
+DT_MESSAGE add value match "sram_ce0_n <= ~sram_ce0_n" 
+DT_MESSAGE add value match "sram_ce0_n <= 'b0" 
+DT_MESSAGE add value match "sram_ce0_n <= 'b0" 
+DT_MESSAGE add value match "sram_ce0_n <= !((flag_ce0 > 3'd2) & (flag_ce0 < 3'd6))" 
+DT_MESSAGE add value match "sram_ce0_n <= !flag_ce0[2]" 
+DT_MESSAGE ruled out RHS != LHS "sram_ce0_n <= 'b1" 
+DT_MESSAGE ruled out RHS != LHS "sram_ce0_n <= 'b1" 
+DT_MESSAGE ruled out relevance 0 "sram_ce0_n <= ~sram_ce0_n" 
+DT_MESSAGE ruled out relevance 0 "sram_ce0_n <= 'b0" 
+DT_MESSAGE ruled out relevance 0 "sram_ce0_n <= 'b0" 
+DT_MESSAGE keep LHS changed relevance not 0 "sram_ce0_n <= !((flag_ce0 > 3'd2) & (flag_ce0 < 3'd6))" 
+DT_MESSAGE ruled out relevance 0 "sram_ce0_n <= !flag_ce0[2]" 
+DT_MESSAGE driver list reduced to single driver "sram_ce0_n <= !((flag_ce0 > 3'd2) & (flag_ce0 < 3'd6))" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.flag_ce0" at 54000265000(0) 
+DT_MESSAGE ruled out RHS != LHS "flag_ce0 <= 'b000" 
+DT_MESSAGE add value match "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE add value match "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE ruled out RHS != LHS "flag_ce0 <= 'b000" 
+DT_MESSAGE keep LHS changed relevance not 0 "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE ruled out relevance 0 "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE driver list reduced to single driver "flag_ce0 <= flag_ce0 + 1'b1" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.flag_ce0" at 54000295000(0) 
+DT_MESSAGE ruled out RHS != LHS "flag_ce0 <= 'b000" 
+DT_MESSAGE add value match "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE add value match "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE ruled out RHS != LHS "flag_ce0 <= 'b000" 
+DT_MESSAGE keep relevance changed "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE keep relevance changed "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_WARNING reverting to old algorithm 2 drivers 
+DT_MESSAGE probability adjusted 0.099000 "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE probability adjusted 0.000000 "flag_ce0 <= flag_ce0 + 1'b1" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.flag_ce0" at 54000305000(0) 
+DT_MESSAGE add value match "flag_ce0 <= 'b000" 
+DT_MESSAGE ruled out RHS != LHS "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE ruled out RHS != LHS "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE add value match "flag_ce0 <= 'b000" 
+DT_MESSAGE ruled out relevance 0 "flag_ce0 <= 'b000" 
+DT_MESSAGE keep LHS changed relevance not 0 "flag_ce0 <= 'b000" 
+DT_MESSAGE driver list reduced to single driver "flag_ce0 <= 'b000" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.ctrl[9:8]" at 54000145000(0) 
+DT_MESSAGE ruled out RHS != LHS "ctrl <= 15'd0" 
+DT_MESSAGE add value match "ctrl <= control" 
+DT_MESSAGE add value match "ctrl <= ctrl" 
+DT_MESSAGE keep relevance changed "ctrl <= control" 
+DT_MESSAGE keep relevance changed "ctrl <= ctrl" 
+DT_WARNING reverting to old algorithm 2 drivers 
+DT_MESSAGE probability adjusted 0.090000 "ctrl <= control" 
+DT_MESSAGE probability adjusted 0.990000 "ctrl <= ctrl" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.ctrl" at 54000145000(0) 
+DT_MESSAGE ruled out RHS != LHS "ctrl <= 15'd0" 
+DT_MESSAGE add value match "ctrl <= control" 
+DT_MESSAGE add value match "ctrl <= ctrl" 
+DT_MESSAGE keep relevance changed "ctrl <= control" 
+DT_MESSAGE keep relevance changed "ctrl <= ctrl" 
+DT_WARNING reverting to old algorithm 2 drivers 
+DT_MESSAGE probability adjusted 0.100000 "ctrl <= control" 
+DT_MESSAGE probability adjusted 1.000000 "ctrl <= ctrl" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.ctrl" at 54000425000(0) 
+DT_MESSAGE add value match "ctrl <= 15'd0" 
+DT_MESSAGE add value match "ctrl <= control" 
+DT_MESSAGE add value match "ctrl <= ctrl" 
+DT_MESSAGE ruled out relevance 0 "ctrl <= 15'd0" 
+DT_MESSAGE keep LHS changed relevance not 0 "ctrl <= control" 
+DT_MESSAGE ruled out relevance 0 "ctrl <= ctrl" 
+DT_MESSAGE driver list reduced to single driver "ctrl <= control" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.flag_ce0" at 54000285000(0) 
+DT_MESSAGE ruled out RHS != LHS "flag_ce0 <= 'b000" 
+DT_MESSAGE add value match "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE add value match "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE ruled out RHS != LHS "flag_ce0 <= 'b000" 
+DT_MESSAGE keep LHS changed relevance not 0 "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE ruled out relevance 0 "flag_ce0 <= flag_ce0 + 1'b1" 
+DT_MESSAGE driver list reduced to single driver "flag_ce0 <= flag_ce0 + 1'b1" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.rd_req_reg_reg" at 54000215000(0) 
+DT_MESSAGE ruled out RHS != LHS "rd_req_reg_reg <= 'b0" 
+DT_MESSAGE add value match "rd_req_reg_reg <= rd_req_reg" 
+DT_MESSAGE driver list reduced to single driver "rd_req_reg_reg <= rd_req_reg" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.rd_req_reg" at 54000205000(0) 
+DT_MESSAGE ruled out RHS != LHS "rd_req_reg <= 'b0" 
+DT_MESSAGE add value match "rd_req_reg <= rd_req" 
+DT_MESSAGE driver list reduced to single driver "rd_req_reg <= rd_req" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.rd_req" at 54000195000(0) 
+DT_MESSAGE ruled out RHS != LHS "rd_req <= 'b0" 
+DT_MESSAGE add value match "rd_req <= sramrd_req_reg" 
+DT_MESSAGE driver list reduced to single driver "rd_req <= sramrd_req_reg" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_sram_controller.sramrd_req_reg" at 54000185000(0) 
+DT_MESSAGE ruled out RHS != LHS "sramrd_req_reg <= 'b0" 
+DT_MESSAGE add value match "sramrd_req_reg <= sramrd_req" 
+DT_MESSAGE driver list reduced to single driver "sramrd_req_reg <= sramrd_req" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.sramrd_req" at 54000165000(0) 
+DT_MESSAGE add value match "sramrd_req = 'b1" 
+DT_MESSAGE ruled out RHS != LHS "sramrd_req = ctrl[4:3] != 2'b10" 
+DT_MESSAGE ruled out RHS != LHS "sramrd_req = 'b0" 
+DT_MESSAGE driver list reduced to single driver "sramrd_req = 'b1" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.sramrd_req" at 54000245000(0) 
+DT_MESSAGE ruled out RHS != LHS "sramrd_req = 'b1" 
+DT_MESSAGE add value match "sramrd_req = ctrl[4:3] != 2'b10" 
+DT_MESSAGE add value match "sramrd_req = 'b0" 
+DT_MESSAGE keep relevance changed "sramrd_req = ctrl[4:3] != 2'b10" 
+DT_MESSAGE keep relevance changed "sramrd_req = 'b0" 
+DT_WARNING reverting to old algorithm 2 drivers 
+DT_MESSAGE probability adjusted 0.000000 "sramrd_req = ctrl[4:3] != 2'b10" 
+DT_MESSAGE probability adjusted 0.950000 "sramrd_req = 'b0" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.cstate" at 47971725000(0) 
+DT_MESSAGE ruled out RHS != LHS "cstate <= IDLE" 
+DT_MESSAGE add contrib changed2 "cstate <= nstate" 
+DT_MESSAGE driver list reduced to single driver "cstate <= nstate" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.nstate" at 47971725000(0) 
+DT_MESSAGE ruled out RHS != LHS "nstate = START" 
+DT_MESSAGE ruled out RHS != LHS "nstate = IDLE" 
+DT_MESSAGE ruled out RHS != LHS "nstate = ERR_I" 
+DT_MESSAGE ruled out RHS != LHS "nstate = ERR_C1" 
+DT_MESSAGE ruled out RHS != LHS "nstate = R_ALL_PRE" 
+DT_MESSAGE ruled out RHS != LHS "nstate = W_ALL" 
+DT_MESSAGE ruled out RHS != LHS "nstate = IDLE" 
+DT_MESSAGE ruled out RHS != LHS "nstate = W_ALL" 
+DT_MESSAGE ruled out RHS != LHS "nstate = BREAK1" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_W" 
+DT_MESSAGE ruled out RHS != LHS "nstate = R_ALL" 
+DT_MESSAGE ruled out RHS != LHS "nstate = R_ALL" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_R_PRE" 
+DT_MESSAGE ruled out RHS != LHS "nstate = BREAK2" 
+DT_MESSAGE ruled out RHS != LHS "nstate = R_ALL" 
+DT_MESSAGE ruled out RHS != LHS "nstate = ERR_I" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_W" 
+DT_MESSAGE ruled out RHS != LHS "nstate = ERR_C2" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_ER_PRE" 
+DT_MESSAGE ruled out RHS != LHS "nstate = IDLE" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_ER_PRE1" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_ER_PRE2" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_ER_PRE3" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_ER_PRE4" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_R" 
+DT_MESSAGE ruled out RHS != LHS "nstate = DONE_R" 
+DT_MESSAGE ruled out RHS != LHS "nstate = WAIT1" 
+DT_MESSAGE add value match "nstate = WAIT2" 
+DT_MESSAGE ruled out RHS != LHS "nstate = WAIT3" 
+DT_MESSAGE ruled out RHS != LHS "nstate = WAIT4" 
+DT_MESSAGE ruled out RHS != LHS "nstate = IDLE" 
+DT_MESSAGE ruled out RHS != LHS "nstate = IDLE" 
+DT_MESSAGE driver list reduced to single driver "nstate = WAIT2" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.WAIT2" at 0(0) 
+DT_MESSAGE single static driver "localparam WAIT2 = 5'd15" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.r_e" at 0(0) 
+DT_MESSAGE single static driver "assign r_e = cnt_rea < 20'h7ffff" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.cnt_rea" at 47971745000(0) 
+DT_MESSAGE ruled out RHS != LHS "cnt_rea <= 20'd0" 
+DT_MESSAGE ruled out RHS != LHS "cnt_rea <= 20'd0" 
+DT_MESSAGE add value match "cnt_rea <= cnt_rea + 1'b1" 
+DT_MESSAGE add contrib changed1 "cnt_rea <= (flag_cnt_rea ? (cnt_rea + 1'b1):cnt_rea)" 
+DT_MESSAGE add value match "cnt_rea <= cnt_rea" 
+DT_MESSAGE keep relevance changed "cnt_rea <= cnt_rea + 1'b1" 
+DT_MESSAGE keep relevance changed "cnt_rea <= (flag_cnt_rea ? (cnt_rea + 1'b1):cnt_rea)" 
+DT_MESSAGE keep relevance changed "cnt_rea <= cnt_rea" 
+DT_WARNING reverting to old algorithm 3 drivers 
+DT_MESSAGE probability adjusted 0.099000 "cnt_rea <= cnt_rea + 1'b1" 
+DT_MESSAGE probability adjusted 0.000000 "cnt_rea <= (flag_cnt_rea ? (cnt_rea + 1'b1):cnt_rea)" 
+DT_MESSAGE probability adjusted 1.000000 "cnt_rea <= cnt_rea" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.cnt_rea" at 47971825000(0) 
+DT_MESSAGE add value match "cnt_rea <= 20'd0" 
+DT_MESSAGE add value match "cnt_rea <= 20'd0" 
+DT_MESSAGE ruled out RHS != LHS "cnt_rea <= cnt_rea + 1'b1" 
+DT_MESSAGE add contrib changed1 "cnt_rea <= (flag_cnt_rea ? (cnt_rea + 1'b1):cnt_rea)" 
+DT_MESSAGE add value match "cnt_rea <= cnt_rea" 
+DT_MESSAGE ruled out relevance 0 "cnt_rea <= 20'd0" 
+DT_MESSAGE keep LHS changed relevance not 0 "cnt_rea <= 20'd0" 
+DT_MESSAGE keep relevance changed "cnt_rea <= (flag_cnt_rea ? (cnt_rea + 1'b1):cnt_rea)" 
+DT_MESSAGE keep relevance changed "cnt_rea <= cnt_rea" 
+DT_WARNING reverting to old algorithm 3 drivers 
+DT_MESSAGE probability adjusted 1.000000 "cnt_rea <= 20'd0" 
+DT_MESSAGE probability adjusted 0.000000 "cnt_rea <= (flag_cnt_rea ? (cnt_rea + 1'b1):cnt_rea)" 
+DT_MESSAGE probability adjusted 0.000000 "cnt_rea <= cnt_rea" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.cstate" at 47971805000(0) 
+DT_MESSAGE add value match "cstate <= IDLE" 
+DT_MESSAGE add value match "cstate <= nstate" 
+DT_MESSAGE ruled out relevance 0 "cstate <= IDLE" 
+DT_MESSAGE keep LHS changed relevance not 0 "cstate <= nstate" 
+DT_MESSAGE driver list reduced to single driver "cstate <= nstate" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.ctrl_reg" at 0(0) 
+DT_MESSAGE add value match "ctrl_reg <= 15'd0" 
+DT_MESSAGE ruled out RHS != LHS "ctrl_reg <= control" 
+DT_MESSAGE add value match "ctrl_reg <= 'b000000000000000" 
+DT_MESSAGE add value match "ctrl_reg <= ctrl_reg" 
+DT_MESSAGE keep relevance changed "ctrl_reg <= 15'd0" 
+DT_MESSAGE keep relevance changed "ctrl_reg <= 'b000000000000000" 
+DT_MESSAGE keep relevance changed "ctrl_reg <= ctrl_reg" 
+DT_WARNING reverting to old algorithm 3 drivers 
+DT_MESSAGE probability adjusted 1.000000 "ctrl_reg <= 15'd0" 
+DT_MESSAGE probability adjusted 0.000000 "ctrl_reg <= 'b000000000000000" 
+DT_MESSAGE probability adjusted 0.000000 "ctrl_reg <= ctrl_reg" 
+
+DT_MESSAGE starting DT for "top_tb.uut.uut_timing.cstate" at 125000(0) 
+DT_MESSAGE ruled out RHS != LHS "cstate <= IDLE" 
+DT_MESSAGE add value match "cstate <= nstate" 
+DT_MESSAGE driver list reduced to single driver "cstate <= nstate" 
+
+Dump DB Order:
+Strap design: SmartLogWaves #9
+ --> /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, path = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, type = 4, #17
+
+End of dump DB Order
+
+

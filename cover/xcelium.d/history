@@ -1,0 +1,7 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(09Jul2025:17:06:11):( /opt/cadence/xceliummain20.09/tools/bin/64bit/xrun -64bit -lwdgen -sv -access +r -svseed random -sva -status -f filelist.f -errormax 15 -coverage all -covoverwrite -covtest test0 -covworkdir cov_work -xmlibdirname cover/xcelium.d -timescale 1ns/1ps -l run.log )
+s2::(09Jul2025:17:07:02):( /opt/cadence/xceliummain20.09/tools/bin/64bit/xrun -64bit -lwdgen -sv -access +r -svseed random -sva -status -f filelist.f -errormax 15 -coverage all -covoverwrite -covtest test0 -covworkdir cov_work -xmlibdirname cover/xcelium.d -timescale 1ns/1ps -l run.log )
+s3::(09Jul2025:17:07:40):( /opt/cadence/xceliummain20.09/tools/bin/64bit/xrun -64bit -lwdgen -sv -access +r -svseed random -sva -status -f filelist.f -errormax 15 -coverage all -covoverwrite -covtest test0 -covworkdir cov_work -xmlibdirname cover/xcelium.d -timescale 1ns/1ps -l run.log )

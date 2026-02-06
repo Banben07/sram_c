@@ -1,0 +1,33 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+cover/xcelium.d/AMSD
+-SVSEED
+random
+-STATUS
+-ERRORMAX
+15
+-COVOVERWRITE
+-COVTEST
+test0
+-COVWORKDIR
+cov_work
+-MESSAGES
++EMGRLOG
+run.log
+-XLSTIME
+1752052060
+-XLKEEP
+-XLMODE
+cover/xcelium.d/run.lnx8664.20.09.d
+-RUNMODE
+-CDSLIB
+cover/xcelium.d/run.lnx8664.20.09.d/cds.lib
+-HDLVAR
+cover/xcelium.d/run.lnx8664.20.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	20.09-s009"

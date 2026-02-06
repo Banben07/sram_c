@@ -1,0 +1,121 @@
+Picked up _JAVA_OPTIONS:  -XX:+ExitOnOutOfMemoryError -XX:OnOutOfMemoryError="touch /home/sakamoto/sram/verisium_debug_logs/out_of_memory_error" 
+CompilerOracle: exclude javax/swing/text/GlyphView.getBreakSpot
+Loading libdac.so from /opt/cadence/verisiumdebug23.09/tools/lib/64bit/libdac.so
+in 'JDACTBDataProvider::openDBInner', dbPath = /home/sakamoto/sram/SmartLogWaves.db/SmartLogWaves.shm, getExplicitLwdFlag() = null
+
+
+**** found lwd dir to be: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.d/cds.lib
+
+in 'SimConnect::loadSnapshotHelper', 'dbH' represents 'SmartLogWaves' db, 'lwdDbH' represents 'SmartLogWaves' db, PPEAttributes were fetched from 'SmartLogWaves' db. PPEAttributes values:
+    isAutofetch = false
+    isPersistentSources = false
+    isXprop = false
+    cdslib = /home/sakamoto/sram/xcelium.d/run.d/cds.lib
+    snapshot = worklib.top_tb:v
+    workdir = /home/sakamoto/sram
+    xceliumDir = /home/sakamoto/sram/xcelium.d
+    rundDir = /home/sakamoto/sram/xcelium.d/run.d
+    bits = 64
+    cds_implicit_tmpdir = 
+    cds_alternate_tmpdir = 
+    du_agent = 
+    lwddir = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+    cds_alternate_cdslib = 
+    elab_options = -CDSLIB ./xcelium.d/run.lnx8664.23.09.d/cds.lib -HDLVAR ./xcelium.d/run.lnx8664.23.09.d/hdl.var -WORK worklib -ERROR 15 -TIMESCALE 1ns/1ps -MESSAGES -ACCESS +r -LWDGEN worklib.top_tb:v worklib.OBUF:v worklib.ODDR:v
+    found = true
+    nclsRun = false
+    includeCdslib = true
+    nclsOpts =  -snapshot -cdslib /home/sakamoto/sram/xcelium.d/run.d/cds.lib -64
+    isMceMode = false
+    isMceInvolved = false
+    mceLshmDbPath = 
+    lowPowerInformationAvailable = false
+    hasLshmFile = false
+    workdirIsDirectory = true
+    hasOverlayRelatedInformation = true
+    cds_implicit_tmplib = worklib
+    cds_other_implicit_tmplibs = 
+
+in 'SimConnect::generateDuAgentCommand', cmd = [/opt/cadence/verisiumdebug23.09/tools.lnx86/simvision/bin/64bit/cds-avs-du-agent, -nocopyright, -nowarn, DLNOCL, -xlm_install_root, /opt/cadence/xceliummain23.09, -cdslib, /home/sakamoto/sram/xcelium.d/run.d/cds.lib, -cds_implicit_tmplib, worklib, -lwddir, /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db, -cellname, top_tb, -64]
+in 'SimConnect::execDuAgent_usingPreEstablishedServiceConnection', duAgent process pid = 18288
+
+
+in 'SimConnect::simControlConnectWithPreEstablishedConnection' overlay db = SmartLogWaves, overlayH = 9, is valid = true, operation = dapOpenOverlay, duFilename = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, isLiveSim = false
+
+Dump DB Order:
+Strap design: SmartLogWaves #9
+ --> SmartLogWaves, path = /home/sakamoto/sram/SmartLogWaves.db/SmartLogWaves.shm/SmartLogWaves.dsn, type = 4, #16
+ --> /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, path = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, type = 4, #17
+
+End of dump DB Order
+
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.lnx8664.23.09.d/cds.lib
+
+
+
+**** Lwd path was derived from given DB. Loading lwd file from: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+Dump DB Order:
+Strap design: SmartLogWaves #9
+ --> SmartLogWaves, path = /home/sakamoto/sram/SmartLogWaves.db/SmartLogWaves.shm/SmartLogWaves.dsn, type = 4, #16
+ --> /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, path = /home/sakamoto/sram/xcelium.d/worklib/top_tb/v/debug_db/top_tb/top_tb.dsn, type = 4, #17
+
+End of dump DB Order
+
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.lnx8664.23.09.d/cds.lib
+
+
+
+**** Lwd path was derived from given DB. Loading lwd file from: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+### Excluding compile: javax.swing.text.GlyphView::getBreakSpot
+in 'JDACTBDataProvider::notifyLiveConnectionDB', sessionId = shell
+
+
+
+
+
+
+**** found lwd dir to be: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.d/cds.lib
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.lnx8664.23.09.d/cds.lib
+
+
+
+**** Lwd path was derived from given DB. Loading lwd file from: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+
+**** found lwd dir to be: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.d/cds.lib
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/xcelium.d/run.lnx8664.23.09.d/cds.lib
+
+
+
+**** Lwd path was derived from given DB. Loading lwd file from: /home/sakamoto/sram/xcelium.d/worklib/top_tb/v
+
+
+

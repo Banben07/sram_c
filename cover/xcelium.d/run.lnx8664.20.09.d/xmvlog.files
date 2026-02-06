@@ -1,0 +1,17 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/sakamoto/sram/tb/tb.v
+/home/sakamoto/sram/RTL/rtl/fifo.v
+/home/sakamoto/sram/RTL/rtl/sram_controller.v
+/home/sakamoto/sram/RTL/rtl/OBUF.v
+/home/sakamoto/sram/RTL/rtl/apb_master.v
+/home/sakamoto/sram/RTL/rtl/ODDR.v
+/home/sakamoto/sram/RTL/rtl/prime_number.v
+/home/sakamoto/sram/RTL/rtl/IOBUF.v
+/home/sakamoto/sram/RTL/rtl/sram.v
+/home/sakamoto/sram/RTL/rtl/timing.v
+/home/sakamoto/sram/RTL/rtl/apb_slave.v
+/home/sakamoto/sram/RTL/rtl/clk_divider.v
+/home/sakamoto/sram/RTL/rtl/top.v

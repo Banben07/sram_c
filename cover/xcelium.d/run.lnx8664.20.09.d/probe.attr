@@ -1,0 +1,10 @@
+lwd_dir /home/sakamoto/sram/cover/xcelium.d/worklib/top_tb/v/debug_db/top_tb/../..
+snapshot_name worklib.top_tb:v
+cells 1
+work_directory /home/sakamoto/sram
+cdslib cover/xcelium.d/run.lnx8664.20.09.d/cds.lib
+cds_implicit_tmplib worklib
+hdlvar cover/xcelium.d/run.lnx8664.20.09.d/hdl.var
+platform x86_64
+bits 64
+xprop 0

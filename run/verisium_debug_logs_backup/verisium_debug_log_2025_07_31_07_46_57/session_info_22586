@@ -1,0 +1,29 @@
+Design
+	Design Connection Mode: Snapshot
+	Design Agent PID: 22767
+	Design Database: /home/sakamoto/sram/run/xcelium.d/worklib/top_tb/v/debug_db/debug_db_design
+Host Info
+	Hostname: ubuntu
+	Verisium Debug PID: 22586
+	OS Version: 6.8.0-65-generic
+	OS Architecture: amd64
+	Scripting Port: 43623
+Databases
+	Flow Database: /home/sakamoto/sram/run/net.db
+	Log Database: /home/sakamoto/sram/run/net.db
+	SHM Database: /home/sakamoto/sram/run/net.db/net.shm
+Versions
+	xcelium version: 23.09-s007
+	lwd/snapshot version: 23.09-s007
+	Verisium Debug Version: 23.09.001-s
+Invocation command: /opt/cadence/verisiumdebug23.09/tools/bin/indago   -db net.db
+Log Files
+	verisium_debug_karaf log: /home/sakamoto/sram/run/verisium_debug_logs/verisium_debug_karaf.log
+	cdns_vwdbr log: /home/sakamoto/sram/run/verisium_debug_logs/cdns_vwdbr.log
+	ida log: /home/sakamoto/sram/run/verisium_debug_logs/ida.log
+	verisium_debug_ippe log: /home/sakamoto/sram/run/verisium_debug_logs/verisium_debug_ippe.log
+	verisium_debug log: /home/sakamoto/sram/run/verisium_debug_logs/verisium_debug.log
+	restore log: /home/sakamoto/sram/run/verisium_debug_logs/restore.log
+	perf log: /home/sakamoto/sram/run/verisium_debug_logs/perf.log
+Session Recording Time: Thu Jul 31 15:46:42 2025
+

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SaveRestore>
+    <connection_type>3</connection_type>
+    <StarsByLLM>
+        <lowLevelManager>com.cadence.smartlog.bl.data.EngineManager.HdlLowLevelManager</lowLevelManager>
+    </StarsByLLM>
+    <radixDataSaveRestore>Recorded</radixDataSaveRestore>
+    <TableScrollerValues>
+        <tableName>smartlogTable</tableName>
+        <horizontalScrollerVal>0</horizontalScrollerVal>
+        <verticalScrollerVal>14968</verticalScrollerVal>
+    </TableScrollerValues>
+    <debugCurrentRuntimeFact xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="debugHDLFact">
+        <seqNum>0</seqNum>
+        <time>15002822500000</time>
+        <timeUnits>fs</timeUnits>
+        <path></path>
+        <isRedStar>false</isRedStar>
+        <index>0</index>
+    </debugCurrentRuntimeFact>
+    <destFiles>
+        <fileName>stdout</fileName>
+        <id>1</id>
+    </destFiles>
+    <runInfoTime>Tue Jul 29 20:50:48 2025
+</runInfoTime>
+    <debugSrcViewerInfo>
+        <debugCurrSelectedSrc>
+            <fileName>/home/sakamoto/sram/RTL/rtl/OBUF.v</fileName>
+            <firstLine>1</firstLine>
+            <scope>OBUF</scope>
+            <operationKind>-1</operationKind>
+            <hasLPTextRefs>false</hasLPTextRefs>
+            <domain>HDL</domain>
+        </debugCurrSelectedSrc>
+    </debugSrcViewerInfo>
+    <topsToolInfo>
+        <topsToolVisibleTab>
+            <tabKind>DESIGN_MASTER</tabKind>
+            <initialRoot></initialRoot>
+            <currentSelection>top_tb.uut.uut_clk_divider</currentSelection>
+            <topsToolSignalPaneSelectedFilterOptions>INOUT</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>ASSERTION</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>INPUT</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>OUTPUT</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>INTERNAL</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>TRANSACTION</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>PARAMETER</topsToolSignalPaneSelectedFilterOptions>
+        </topsToolVisibleTab>
+        <topsToolVisibleTab>
+            <tabKind>TESTBENCH_MASTER</tabKind>
+            <initialRoot></initialRoot>
+            <currentSelection></currentSelection>
+        </topsToolVisibleTab>
+        <topsToolVisibleTab>
+            <tabKind>PACKAGES_MASTER</tabKind>
+            <initialRoot></initialRoot>
+            <currentSelection></currentSelection>
+        </topsToolVisibleTab>
+        <topsToolSelectedTab>
+            <tabKind>DESIGN_MASTER</tabKind>
+            <initialRoot></initialRoot>
+            <currentSelection>top_tb.uut.uut_clk_divider</currentSelection>
+            <topsToolSignalPaneSelectedFilterOptions>INOUT</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>ASSERTION</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>INPUT</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>OUTPUT</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>INTERNAL</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>TRANSACTION</topsToolSignalPaneSelectedFilterOptions>
+            <topsToolSignalPaneSelectedFilterOptions>PARAMETER</topsToolSignalPaneSelectedFilterOptions>
+        </topsToolSelectedTab>
+    </topsToolInfo>
+</SaveRestore>

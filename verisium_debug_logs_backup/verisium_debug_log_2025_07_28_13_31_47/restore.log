@@ -1,0 +1,9 @@
+The following components were not restored:
+*******************************************
+
+Opened files
+************
+sram.v
+top.v
+timing.v
+

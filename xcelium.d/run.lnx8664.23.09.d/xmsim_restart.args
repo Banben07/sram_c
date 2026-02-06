@@ -1,0 +1,30 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-SVSEED
+random
+-STATUS
+-ERRORMAX
+15
+-INPUT
+run.tcl
+-MESSAGES
++EMGRLOG
+run.log
+-XLSTIME
+1753793448
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx8664.23.09.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.23.09.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.23.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	23.09-s007"
+-XLNAME
+./xcelium.d/run.lnx8664.23.09.d/ubuntu_dc484e1d-d8bd-4900-8c64-969eb3e9708c

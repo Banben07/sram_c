@@ -1,0 +1,37 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+cover/xcelium.d/run.lnx8664.20.09.d
+-RUNMODE
+-amsdlibdir
+cover/xcelium.d/AMSD
+-sv
+-STATUS
+./tb/tb.v
+./RTL/rtl/fifo.v
+./RTL/rtl/sram_controller.v
+./RTL/rtl/OBUF.v
+./RTL/rtl/apb_master.v
+./RTL/rtl/ODDR.v
+./RTL/rtl/prime_number.v
+./RTL/rtl/IOBUF.v
+./RTL/rtl/sram.v
+./RTL/rtl/timing.v
+./RTL/rtl/apb_slave.v
+./RTL/rtl/clk_divider.v
+./RTL/rtl/top.v
+-ERRORMAX
+15
+-XMLIBDIRNAME
+cover/xcelium.d
+-CDSLIB
+cover/xcelium.d/run.lnx8664.20.09.d/cdsrun.lib
+-HDLVAR
+cover/xcelium.d/run.lnx8664.20.09.d/hdlrun.var
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+cover/xcelium.d/run.lnx8664.20.09.d/xllibs
+-ALLOWUNBOUND

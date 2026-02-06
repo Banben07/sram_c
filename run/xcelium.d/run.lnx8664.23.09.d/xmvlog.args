@@ -1,0 +1,27 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx8664.23.09.d
+-RUNMODE
+-sv
+-DEFINE
+NETLIST_SIM
+-VFILE
+/home/sakamoto/NangateOpenCellLibrary/Front_End/Verilog/NangateOpenCellLibrary.v
+/home/sakamoto/sram/results/top_netlist.v
+/home/sakamoto/sram/RTL/rtl/sram.v
+/home/sakamoto/sram/RTL/rtl/apb_slave.v
+/home/sakamoto/sram/RTL/rtl/fifo.v
+/home/sakamoto/sram/tb/tb.v
+-CDSLIB
+./xcelium.d/run.lnx8664.23.09.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.23.09.d/hdlrun.var
+-no_analogsolver
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx8664.23.09.d/xllibs
+-ALLOWUNBOUND

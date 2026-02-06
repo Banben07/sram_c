@@ -1,0 +1,36 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++sdf_cond_zero
++sdf_delay_sel_minimum
++xprop
++define+NETLIST_SIM
++sdf_no_warnings
++sdf_verbose
++pulse_e/1
++pulse_r/1
+-SDF_NO_WARNINGS
+-LICQUEUE
+-SDF_VERBOSE
+-INPUT
+debug_wave.tcl
+-MESSAGES
++EMGRLOG
+xrun.log
+-XLSTIME
+1753949075
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx8664.23.09.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.23.09.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.23.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	23.09-s007"
+-XLNAME
+./xcelium.d/run.lnx8664.23.09.d/ubuntu_d7e24815-a82b-41dc-9b17-368ee40b33c2

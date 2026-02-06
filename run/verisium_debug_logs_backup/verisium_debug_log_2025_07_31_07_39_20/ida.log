@@ -1,0 +1,10 @@
+15:39:14:3914 [important] [FelixStartLevel] WARN  - got the following for key values in msg_destination_files: 1
+15:39:14:3914 [important] [FelixStartLevel] WARN  - Dest File: key=1 val=stdout, shortName: stdout
+15:39:15:3915 [important] [Indago DAC notify callback receiver] WARN  - Got dakNotify_State_Exit event with data: why user
+15:39:15:3915 [important] [FelixStartLevel] INFO  - xmsim gcc version is 9.3.0
+15:39:15:3915 [important] [FelixStartLevel] INFO  - indago gcc version is 9.3.0
+15:39:16:3916 [com.cadence.smartlog.bl.common.SLUtils] [TangoTaskManager-8] INFO  - query: 
+15:39:18:3918 [important] [TangoTaskManager-4] INFO  - ScriptingActivator while loop has finished
+15:39:19:3919 [important] [AWT-EventQueue-0] WARN  - going to call getModuleDefinitionByInstanceFullPath_slowPerformance for path top_tb which might have a very slow performance
+15:39:19:3919 [com.cadence.smartlog.bl.common.SLUtils] [TangoTaskManager-6] INFO  - query: 
+15:39:38:3938 [important] [Indago DAC notify callback receiver] WARN  - Got dakNotify_State_Crash event with data: diag {} requests {}

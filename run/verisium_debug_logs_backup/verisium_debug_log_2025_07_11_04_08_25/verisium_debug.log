@@ -1,0 +1,87 @@
+Picked up _JAVA_OPTIONS:  -XX:+ExitOnOutOfMemoryError -XX:OnOutOfMemoryError="touch /home/sakamoto/sram/run/verisium_debug_logs/out_of_memory_error" 
+CompilerOracle: exclude javax/swing/text/GlyphView.getBreakSpot
+Loading libdac.so from /opt/cadence/verisiumdebug23.09/tools/lib/64bit/libdac.so
+in 'JDACTBDataProvider::openDBInner', dbPath = /home/sakamoto/sram/run/net.db/net.shm, getExplicitLwdFlag() = null
+
+
+**** found lwd dir to be: /home/sakamoto/sram/run/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/run/xcelium.d/run.d/cds.lib
+
+in 'SimConnect::loadSnapshotHelper', 'dbH' represents 'net' db, 'lwdDbH' represents 'net' db, PPEAttributes were fetched from 'net' db. PPEAttributes values:
+    isAutofetch = false
+    isPersistentSources = false
+    isXprop = false
+    cdslib = /home/sakamoto/sram/run/xcelium.d/run.d/cds.lib
+    snapshot = worklib.top_tb:v
+    workdir = /home/sakamoto/sram/run
+    xceliumDir = /home/sakamoto/sram/run/xcelium.d
+    rundDir = /home/sakamoto/sram/run/xcelium.d/run.d
+    bits = 64
+    cds_implicit_tmpdir = 
+    cds_alternate_tmpdir = 
+    du_agent = 
+    lwddir = /home/sakamoto/sram/run/xcelium.d/worklib/top_tb/v
+    cds_alternate_cdslib = 
+    elab_options = -CDSLIB ./xcelium.d/run.lnx8664.23.09.d/cds.lib -HDLVAR ./xcelium.d/run.lnx8664.23.09.d/hdl.var -WORK worklib -SDF_VERBOSE +define+NETLIST_SIM +sdf_verbose -TIMESCALE 1ns/1ps -MESSAGES -ACCESS +rwc top_tb
+    found = true
+    nclsRun = false
+    includeCdslib = true
+    nclsOpts =  -snapshot -cdslib /home/sakamoto/sram/run/xcelium.d/run.d/cds.lib -64
+    isMceMode = false
+    isMceInvolved = false
+    mceLshmDbPath = 
+    lowPowerInformationAvailable = false
+    hasLshmFile = false
+    workdirIsDirectory = true
+    hasOverlayRelatedInformation = true
+    cds_implicit_tmplib = worklib
+    cds_other_implicit_tmplibs = 
+
+in 'SimConnect::generateIppeCommand', cmd = [/opt/cadence/verisiumdebug23.09/tools.lnx86/simvision/bin/64bit/ippe, -nocopyright, -nowarn, DLNOCL, -xlm_install_root, /opt/cadence/xceliummain23.09, -cdslib, /home/sakamoto/sram/run/xcelium.d/run.d/cds.lib, -snapshot, worklib.top_tb:v, -64]
+in 'SimConnect::execIPPE_usingPreEstablishedServiceConnection', ippe process pid = 46122
+
+
+in 'SimConnect::simControlConnectWithPreEstablishedConnection' overlay db = net, overlayH = 9, is valid = true, operation = dapOpenOverlay, duFilename = null, isLiveSim = false
+
+Dump DB Order:
+Strap design: net #9
+ --> net, path = /home/sakamoto/sram/run/net.db/net.shm/net.dsn, type = 4, #16
+
+End of dump DB Order
+
+
+
+Dump DB Order:
+Strap design: net #9
+ --> net, path = /home/sakamoto/sram/run/net.db/net.shm/net.dsn, type = 4, #16
+
+End of dump DB Order
+
+
+### Excluding compile: javax.swing.text.GlyphView::getBreakSpot
+in 'JDACTBDataProvider::notifyLiveConnectionDB', sessionId = shell
+
+
+
+
+
+
+**** found lwd dir to be: /home/sakamoto/sram/run/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/run/xcelium.d/run.d/cds.lib
+
+
+
+**** found lwd dir to be: /home/sakamoto/sram/run/xcelium.d/worklib/top_tb/v
+
+
+
+**** found cdslib to be: /home/sakamoto/sram/run/xcelium.d/run.d/cds.lib
+
+
+

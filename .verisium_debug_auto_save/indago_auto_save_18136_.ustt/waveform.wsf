@@ -1,0 +1,79 @@
+# Indago Command Script (Thu, 31 Jul 2025 15:33:43 +0800)
+#
+# Version 23.09.001-s
+
+#
+# Markers
+#
+# CDL at time 15,002,822.5ns
+
+#
+# Time Folding
+#
+
+#
+# Column configuration
+#
+waveform column remove -all
+waveform column configure -align left -width 9 name
+waveform column configure -align left -width 5 value
+
+#
+# Signal List
+#
+waveform add {top_tb.uut.cor_data}
+waveform add {top_tb.uut.SRAM_ADDR_WIDTH}
+waveform add {top_tb.uut.SRAM_DATA_WIDTH}
+waveform add {top_tb.uut.clk_rd}
+waveform add {top_tb.uut.clk_sg}
+waveform add {top_tb.uut.clk_wr}
+waveform add {top_tb.uut.control}
+waveform add {top_tb.uut.ctrl}
+waveform add {top_tb.uut.data_reg_reg}
+waveform add {top_tb.uut.done}
+waveform add {top_tb.uut.err_a}
+waveform add {top_tb.uut.err_addr}
+waveform add {top_tb.uut.err_cnt}
+waveform add {top_tb.uut.err_counter}
+waveform add {top_tb.uut.err_data}
+waveform add {top_tb.uut.err_inj}
+waveform add {top_tb.uut.err_inj_num}
+waveform add {top_tb.uut.err_sys}
+waveform add {top_tb.uut.err_sys_hit}
+waveform add {top_tb.uut.ext_clk_216M}
+waveform add {top_tb.uut.ext_rst_n}
+waveform add {top_tb.uut.fifo_wen}
+waveform add {top_tb.uut.freq}
+waveform add {top_tb.uut.half_rea}
+waveform add {top_tb.uut.half_wrt}
+waveform add {top_tb.uut.idle}
+waveform add {top_tb.uut.idle2}
+waveform add {top_tb.uut.led}
+waveform add {top_tb.uut.m_data_s2d}
+waveform add {top_tb.uut.s_data_d2s}
+waveform add {top_tb.uut.sram_addr}
+waveform add {top_tb.uut.sram_ce0_n}
+waveform add {top_tb.uut.sram_ce1_n}
+waveform add {top_tb.uut.sram_data}
+waveform add {top_tb.uut.sram_data_r}
+waveform add {top_tb.uut.sram_data_w}
+waveform add {top_tb.uut.sram_oe_n}
+waveform add {top_tb.uut.sram_we_n}
+waveform add {top_tb.uut.sramrd_addr}
+waveform add {top_tb.uut.sramrd_data}
+waveform add {top_tb.uut.sramrd_req}
+waveform add {top_tb.uut.sramrd_req_reg}
+waveform add {top_tb.uut.sramwr_addr}
+waveform add {top_tb.uut.sramwr_data}
+waveform add {top_tb.uut.sramwr_req}
+waveform add {top_tb.uut.sramwr_req_reg}
+waveform add {top_tb.uut.up_down}
+
+#
+# Visible Time Range
+#
+waveform xview limits 15,002,593.636ns 15,003,051.364ns
+#
+# Insertion Point
+#
+waveform insertion {,46}

@@ -1,0 +1,29 @@
+# Indago Command Script (Thu, 31 Jul 2025 16:04:09 +0800)
+#
+# Version 23.09.001-s
+
+#
+# Markers
+#
+# CDL at time 0ns
+
+#
+# Time Folding
+#
+
+#
+# Column configuration
+#
+waveform column remove -all
+waveform column configure -align left -width 9 name
+waveform column configure -align left -width 5 value
+
+
+#
+# Visible Time Range
+#
+waveform xview limits 0ns 2,000ns
+#
+# Insertion Point
+#
+waveform insertion {,-1}

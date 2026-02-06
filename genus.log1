@@ -1,0 +1,604 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2020 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+Version: 20.10-p001_1, built Fri Dec 11 00:29:55 PST 2020
+Options: -files run_synthesis.tcl 
+Date:    Thu Jul 31 15:33:59 2025
+Host:    ubuntu (x86_64 w/Linux 6.8.0-65-generic) (8cores*8cpus*1physical cpu*13th Gen Intel(R) Core(TM) i7-13700 30720KB) (28408356KB)
+PID:     18646
+OS:      Unsupported OS as /etc does not have release info
+
+Checking out license: Genus_Synthesis
+This version is not authorized for use at this site. Please contact your Cadence representative for more information
+
+Loading tool scripts...
+
+Finished loading tool scripts (4 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source run_synthesis.tcl
+#@ Begin verbose source ./run_synthesis.tcl
+@file(run_synthesis.tcl) 5: set DESIGN_NAME "top"
+@file(run_synthesis.tcl) 6: set VERILOG_DIR "./RTL/rtl"
+@file(run_synthesis.tcl) 7: set REPORTS_DIR "./reports"
+@file(run_synthesis.tcl) 8: set RESULTS_DIR "./results"
+@file(run_synthesis.tcl) 11: exec mkdir -p $REPORTS_DIR
+@file(run_synthesis.tcl) 12: exec mkdir -p $RESULTS_DIR
+@file(run_synthesis.tcl) 19: set NANGATE_LIB_PATH "/home/sakamoto/NangateOpenCellLibrary/Front_End/Liberty/ECSM"
+@file(run_synthesis.tcl) 22: set_db max_cpus_per_server 8
+  Setting attribute of root '/': 'max_cpus_per_server' = 8
+@file(run_synthesis.tcl) 23: set_multi_cpu_usage -local_cpu 8
+@file(run_synthesis.tcl) 26: set_db init_lib_search_path [list \
+    "$NANGATE_LIB_PATH" \
+]
+  Setting attribute of root '/': 'init_lib_search_path' = /home/sakamoto/NangateOpenCellLibrary/Front_End/Liberty/ECSM
+@file(run_synthesis.tcl) 31: read_libs [list \
+    "NangateOpenCellLibrary_typical_ecsm.lib" \
+]
+
+Threads Configured:3
+
+  Message Summary for Library NangateOpenCellLibrary_typical_ecsm.lib:
+  ********************************************************************
+  An unsupported construct was detected in this library. [LBR-40]: 1
+  ********************************************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.100000, 25.000000) in library 'NangateOpenCellLibrary_typical_ecsm.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA_X1' must have an output pin.
+        : Add the missing output pin(s), then reload the library. Else the library cell will be marked as timing model i.e. unusable. Timing_model means that the cell does not have any defined function. If there is no output pin, Genus will mark library cell as unusable i.e. the attribute 'usable' will be marked to 'false' on the libcell. Therefore, the cell is not used for mapping and it will not be picked up from the library for synthesis. If you query the attribute 'unusable_reason' on the libcell; result will be: 'Library cell has no output pins.'Note: The message LBR-9 is only for the logical pins and not for the power_ground pins. Genus will depend upon the output function defined in the pin group (output pin) of the cell, to use it for mapping. The pg_pin will not have any function defined.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'ANTENNA_X1' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X1' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X1' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X2' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X4' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X4' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X8' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X8' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X16' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X16' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X32' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'FILLCELL_X32' must have an output pin.
+@file(run_synthesis.tcl) 36: set_db hdl_track_filename_row_col true
+Info   : Enabled hdl_track_filename_row_col attribute.
+       : Setting this attribute to 'true' can have an impact on the run time. Use this attribute only when filename, line number, and column information are needed in reports.
+  Setting attribute of root '/': 'hdl_track_filename_row_col' = true
+@file(run_synthesis.tcl) 37: set_db information_level 1
+  Setting attribute of root '/': 'information_level' = 1
+@file(run_synthesis.tcl) 40: puts "========================================"
+========================================
+@file(run_synthesis.tcl) 41: puts "读取 SRAM控制器 Verilog 设计文件"
+读取 SRAM控制器 Verilog 设计文件
+@file(run_synthesis.tcl) 42: puts "========================================"
+========================================
+@file(run_synthesis.tcl) 45: set MODULES {top}
+@file(run_synthesis.tcl) 48: foreach module $MODULES {
+    puts "\n分析模块: $module"
+    puts "========================================"
+    
+    # 读取所有相关 Verilog 文件（按依赖顺序）
+    set verilog_files [list \
+        "$VERILOG_DIR/prime_number.v" \
+        "$VERILOG_DIR/clk_divider.v" \
+        "$VERILOG_DIR/timing.v" \
+        "$VERILOG_DIR/sram_controller.v" \
+        "$VERILOG_DIR/top.v" \
+    ]
+    
+    # 检查并读取存在的文件
+    foreach vfile $verilog_files {
+        if {[file exists $vfile]} {
+            read_hdl $vfile
+        } else {
+            puts "    警告: 文件 $vfile 不存在"
+        }
+    }
+    
+    # elaborate模块
+    if {[catch {elaborate $module} result]} {
+        puts "    错误: 无法elaborate模块 $module: $result"
+        continue
+    }
+        
+    # 检查设计
+    check_design -unresolved
+    
+    # 创建约束
+    # 查找时钟端口 - 基于top.v的实际端口
+    set clock_ports ""
+    foreach clk_name {ext_clk_200M ext_clk_175M ext_clk_218M} {
+        if {![catch {set found_port [get_ports $clk_name]} result]} {
+            lappend clock_ports $found_port
+            puts "    找到时钟端口: $clk_name"
+        }
+    }
+    
+    if {[llength $clock_ports] == 0} {
+        puts "    警告: 未找到预期的时钟端口"
+        puts "    可用端口: [get_ports]"
+        continue
+    }
+    
+         # 执行综合（使用固定的时钟频率）
+     puts "  使用固定时钟频率进行综合..."
+     
+     # 清理之前的时序约束
+     reset_design -timing
+        
+             # 为每个找到的时钟端口创建约束
+     set clk_idx 0
+     foreach clock_port $clock_ports {
+         incr clk_idx
+         set clk_name_generic "clk${clk_idx}"
+         set port_name [get_object_name $clock_port]
+         
+         # 根据top.v中的实际时钟设置固定频率
+         switch -glob $port_name {
+             "*200M*" {
+                 set clk_period [expr 1000.0 / 200]  ; # 200MHz = 5.0ns
+                 puts "    设置 $port_name 为 200MHz (5.0ns)"
+             }
+             "*175M*" {
+                 set clk_period [expr 1000.0 / 175]  ; # 175MHz = 5.7ns
+                 puts "    设置 $port_name 为 175MHz (5.7ns)"
+             }
+             "*218M*" {
+                 set clk_period [expr 1000.0 / 218]  ; # 218MHz = 4.6ns
+                 puts "    设置 $port_name 为 218MHz (4.6ns)"
+             }
+             default {
+                 set clk_period 10.0  ; # 默认100MHz
+                 puts "    设置 $port_name 为 100MHz (默认)"
+             }
+         }
+         
+         create_clock -name $clk_name_generic -period $clk_period $clock_port
+         
+         # 设置更小的时钟不确定性
+         set_clock_uncertainty -setup 0.05 [get_clocks $clk_name_generic]
+         set_clock_uncertainty -hold 0.02 [get_clocks $clk_name_generic]
+     }
+        
+             # 设置输入输出延迟约束（更宽松的约束）
+     set all_clocks [get_clocks]
+     
+     # 获取所有时钟端口的名称
+     set clock_port_names ""
+     foreach clock_port $clock_ports {
+         lappend clock_port_names [get_object_name $clock_port]
+     }
+     puts "    时钟端口: $clock_port_names"
+     
+     # 从输入端口中排除时钟端口（避免SDC-201警告）
+     set all_input_ports [all_inputs]
+     set non_clock_inputs $all_input_ports
+     foreach clk_port_name $clock_port_names {
+         if {![catch {set clk_port [get_ports $clk_port_name]} result]} {
+             set non_clock_inputs [remove_from_collection $non_clock_inputs $clk_port]
+         }
+     }
+     
+     set output_ports [all_outputs]
+     
+     # 使用主时钟作为参考，设置更合理的延迟约束
+     if {[sizeof_collection $non_clock_inputs] > 0 && [sizeof_collection $all_clocks] > 0} {
+         set main_clock [get_object_name [index_collection $all_clocks 0]]
+         # 减少输入延迟约束到20%的时钟周期
+         set_input_delay -max 0.2 -clock $main_clock $non_clock_inputs
+         set_input_delay -min 0.1 -clock $main_clock $non_clock_inputs
+         puts "    设置输入延迟: 0.2ns (max), 0.1ns (min) for [sizeof_collection $non_clock_inputs] ports"
+     }
+     
+     if {[sizeof_collection $output_ports] > 0 && [sizeof_collection $all_clocks] > 0} {
+         set main_clock [get_object_name [index_collection $all_clocks 0]]
+         # 减少输出延迟约束到20%的时钟周期  
+         set_output_delay -max 0.2 -clock $main_clock $output_ports
+         set_output_delay -min 0.1 -clock $main_clock $output_ports
+         puts "    设置输出延迟: 0.2ns (max), 0.1ns (min) for [sizeof_collection $output_ports] ports"
+     }
+     
+     # 设置时钟域crossing约束（简化版本，兼容老版本工具）
+     if {[sizeof_collection $all_clocks] > 1} {
+         puts "    发现多时钟域([sizeof_collection $all_clocks]个)，设置时钟关系..."
+         # 为跨时钟域路径设置false path（更安全的做法）
+         set clock_list [get_clocks]
+         for {set i 0} {$i < [sizeof_collection $clock_list]} {incr i} {
+             set clk1 [index_collection $clock_list $i]
+             for {set j [expr $i+1]} {$j < [sizeof_collection $clock_list]} {incr j} {
+                 set clk2 [index_collection $clock_list $j]
+                 set clk1_name [get_object_name $clk1]
+                 set clk2_name [get_object_name $clk2]
+                 puts "      设置 $clk1_name <-> $clk2_name 异步关系"
+                 set_false_path -from $clk1_name -to $clk2_name
+                 set_false_path -from $clk2_name -to $clk1_name
+             }
+         }
+     }
+        
+             # 设置驱动强度和负载
+     if {[sizeof_collection $non_clock_inputs] > 0} {
+         set_driving_cell -lib_cell INV_X1 $non_clock_inputs
+     }
+     if {[sizeof_collection $output_ports] > 0} {
+         set_load 0.1 $output_ports
+     }
+     
+     # 对频率控制信号设置特殊约束（这些是准静态信号）
+     if {![catch {set freq_ports [get_ports freq*]} result]} {
+         puts "    为频率控制信号设置准静态约束..."
+         if {[sizeof_collection $freq_ports] > 0 && [sizeof_collection $all_clocks] > 0} {
+             set main_clock [get_object_name [index_collection $all_clocks 0]]
+             # 这些信号变化很慢，设置更宽松的约束
+             set_input_delay -max 0.1 -clock $main_clock $freq_ports
+             set_input_delay -min 0.0 -clock $main_clock $freq_ports
+             puts "      频率控制端口([sizeof_collection $freq_ports]个): 设置为准静态信号"
+             
+             # 设置这些信号的false path，因为它们是配置信号
+             set_false_path -from $freq_ports
+         }
+     }
+     
+     # 设置综合努力程度和优化选项
+     set_db syn_generic_effort high
+     set_db syn_map_effort high
+     set_db syn_opt_effort high
+     
+     # 启用时序驱动优化（兼容老版本工具）
+     if {![catch {set_db syn_opt_timing_high_effort_script true} result]} {
+         puts "    启用高级时序优化"
+     } else {
+         puts "    警告: 当前版本不支持高级时序优化选项"
+     }
+     
+     if {![catch {set_db timing_enable_multiple_clocks_per_reg true} result]} {
+         puts "    启用多时钟寄存器支持"
+     }
+     
+     # 设置面积和时序权重
+     if {![catch {set_db syn_global_effort high} result]} {
+         puts "    设置全局综合努力度为高"
+     }
+     
+     # 执行综合
+     syn_generic
+     syn_map
+     syn_opt
+     
+     # 生成报告
+     puts "    生成报告..."
+     report_timing -max_paths 10 > "$REPORTS_DIR/${module}_timing.rpt"
+     report_area > "$REPORTS_DIR/${module}_area.rpt"
+     report_power > "$REPORTS_DIR/${module}_power.rpt"
+        
+             # 时序分析
+     puts "    解析时序结果..."
+     set temp_file "/tmp/timing_${module}.rpt"
+     report_timing -max_paths 1 -nworst 1 > $temp_file
+
+     # 初始化变量
+     set slack "N/A"
+     set critical_path_delay "N/A"
+     set achieved_freq "N/A"
+     set timing_met "Unknown"
+     set data_path_delay "N/A"
+
+     set file_handle [open $temp_file "r"]
+     set file_content [read $file_handle]
+     close $file_handle
+
+     # 检查是否有时序路径
+     if {[regexp {No unconstrained paths found} $file_content] || [regexp {No paths found} $file_content]} {
+         set timing_met "✓ 满足"
+         set slack "正无穷"
+         set critical_path_delay "N/A"
+         set achieved_freq "满足所有约束"
+         puts "    时序满足，无关键路径。"
+
+     } else {
+         # 解析slack值
+         set slack_found 0
+         if {[regexp {Slack:=\s*([-\.0-9]+)} $file_content - slack_value]} {
+             set slack $slack_value
+             set slack_found 1
+             if {$slack_value >= 0} {
+                 set timing_met "✓ 满足"
+             } else {
+                 set timing_met "✗ 违例"
+             }
+         }
+
+         # 解析数据路径延迟
+         if {[regexp {Data Path:-\s+([-\.0-9]+)} $file_content - path_delay]} {
+             set data_path_delay $path_delay
+         }
+         
+         # 计算实际关键路径延迟和频率
+         if {$slack_found && [string is double $slack]} {
+             # 假设主时钟周期为5.0ns (200MHz)作为基准
+             set base_period_ps 5000.0
+             
+             # 实际关键路径延迟 = 基准周期 - slack
+             set critical_path_delay [format "%.1f" [expr $base_period_ps - $slack]]
+             
+             # 计算实际可达频率
+             if {$critical_path_delay > 0} {
+                 set achieved_freq [format "%.1f" [expr 1000000.0 / $critical_path_delay]]
+             } else {
+                 set achieved_freq "N/A"
+             }
+         } else {
+             # 如果没有slack信息，尝试用数据路径延迟估算
+             if {[info exists data_path_delay] && [string is double $data_path_delay] && $data_path_delay > 0} {
+                 set critical_path_delay $data_path_delay
+                 set achieved_freq [format "%.1f" [expr 1000000.0 / $data_path_delay]]
+             }
+         }
+
+         if {$slack_found} {
+             puts "    提取到 Slack: ${slack}ps"
+         } else {
+             puts "    警告: 未能解析出slack信息。"
+         }
+     }
+     
+     file delete $temp_file
+
+     puts "    数据路径延迟: ${data_path_delay}ps"
+     puts "    关键路径延迟: ${critical_path_delay}ps"  
+     puts "    实际可达频率: ${achieved_freq}MHz"
+     puts "    时序裕量 (Slack): ${slack}ps"
+     puts "    时序状态: $timing_met"
+
+     set results_file [open "$RESULTS_DIR/${module}_synthesis_results.txt" "w"]
+     puts $results_file "SRAM控制器综合结果: 数据路径: ${data_path_delay}ps, 实际频率: ${achieved_freq}MHz, 裕量: ${slack}ps, 状态: $timing_met"
+     close $results_file
+    
+    puts "\n    保存模块 ${module} 在最高频率约束下的结果..."
+    write_hdl > "$RESULTS_DIR/${module}_netlist.v"
+    write_sdc > "$RESULTS_DIR/${module}_constraints.sdc"
+    write_sdf -design $module -version "3.0" -timescale ps -setuphold split -recrem split > "$RESULTS_DIR/${module}_typical.sdf"
+    
+    delete_obj [get_designs *]
+}
+
+分析模块: top
+========================================
+    initial begin
+          |
+Warning : Ignoring unsynthesizable construct. [VLOGPT-37]
+        : Initial in file './RTL/rtl/prime_number.v' on line 11, column 11.
+        : For example, the following constructs will be ignored:
+    - initial block
+    - final block
+    - program block
+    - property block
+    - sequence block
+    - covergroup
+    - checker block
+    - gate drive strength
+    - system task enable
+    - reg declaration with initial value
+    - specify block.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '5K_hvratio_1_1' is non-monotonic.
+        : Non-monotonic wireload models can cause problems during synthesis and/or mapping.  Raising some of the points in the curve to give it a monotonic shape.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '5K_hvratio_1_2' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '5K_hvratio_1_4' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '3K_hvratio_1_1' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '3K_hvratio_1_2' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '3K_hvratio_1_2' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '3K_hvratio_1_2' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '3K_hvratio_1_4' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '1K_hvratio_1_1' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '1K_hvratio_1_2' is non-monotonic.
+Warning : Non-monotonic wireload model found. [LBR-81]
+        : 'Length' table in wireload model '1K_hvratio_1_4' is non-monotonic.
+Info    : Elaborating Design. [ELAB-1]
+        : Elaborating top-level block 'top' from file './RTL/rtl/top.v'.
+Warning : Using default parameter value for module elaboration. [CDFG-818]
+        : Elaborating block 'top' with default parameters value.
+Warning : In legacy_ui mode, Genus creates a blackbox as description for a module is not found. Black boxes represent unresolved references in the design and are usually not expected. Another possible reason is, some libraries are not read and the tool could not get the content for some macros or lib_cells. [CDFG-428]
+        : A blackbox was created for instance 'IOBUF_inst' in file './RTL/rtl/top.v' on line 145.
+        : Check the kind of module a black box is. If it is a lib_cell or a macro, check why the corresponding .lib was not read in. This could be either due to a missing or faulty file or due to an incomplete init_lib_search_path attribute value making restricting access to the missing file. If it is a module of your design, verify whether the path to this module is a part of the files you read or else check that the init_hdl_search_path attribute is not missing some paths.
+Warning : Signal referenced before it is assigned. This may cause simulation mismatches between the original and synthesized designs. [CDFG-381]
+        : Signal 'sramwr_addr' in module 'timing_SRAM_DATA_WIDTH40_SRAM_ADDR_WIDTH19' in file './RTL/rtl/timing.v' on line 322.
+        : Inside an always block of the verilog file or the process statement of the vhdl file, a signal is referred before it is assigned. Modify the RTL to assign the signal before referring it inside the always block of the verilog or the process statement of the vhdl.
+Warning : Unreachable statements for case item. [CDFG-472]
+        : Case item 'default' in module 'timing_SRAM_DATA_WIDTH40_SRAM_ADDR_WIDTH19' in file './RTL/rtl/timing.v' on line 335.
+Warning : Signal referenced before it is assigned. This may cause simulation mismatches between the original and synthesized designs. [CDFG-381]
+        : Signal 'sramrd_addr' in module 'timing_SRAM_DATA_WIDTH40_SRAM_ADDR_WIDTH19' in file './RTL/rtl/timing.v' on line 343.
+Warning : Connected signal is wider than module port. [CDFG-464]
+        : Signal width (7) does not match width of input port 'idle2' (1) of instance 'uut_timing' of module 'timing_SRAM_DATA_WIDTH40_SRAM_ADDR_WIDTH19' in file './RTL/rtl/top.v' on line 167.
+        : This may cause simulation mismatches between the original and synthesized designs.
+Warning : Removing unused register. [CDFG-508]
+        : Removing unused flip-flop register 'wr_req' in module 'sram_controller_SRAM_DATA_WIDTH40_SRAM_ADDR_WIDTH19' in file './RTL/rtl/sram_controller.v' on line 103.
+        : Genus removes the flip-flop or latch inferred for an unused signal or variable. To preserve the flip-flop or latch, set the hdl_preserve_unused_registers attribute to true or use a pragma in the RTL.
+Warning : Removing unused register. [CDFG-508]
+        : Removing unused flip-flop register 'wr_req_reg' in module 'sram_controller_SRAM_DATA_WIDTH40_SRAM_ADDR_WIDTH19' in file './RTL/rtl/sram_controller.v' on line 111.
+Warning : Removing unused register. [CDFG-508]
+        : Removing unused flip-flop register 'rd_req_reg_reg_reg_reg' in module 'sram_controller_SRAM_DATA_WIDTH40_SRAM_ADDR_WIDTH19' in file './RTL/rtl/sram_controller.v' on line 159.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[0]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+        : The undriven signal handling can be controlled by setting the attribute 'hdl_unconnected_value' before syn_generic command.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[1]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[2]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[3]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[4]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[5]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[6]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[7]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[8]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[9]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[10]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[11]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[12]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[13]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[14]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[15]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[16]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[17]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[18]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Warning : Undriven signal detected. [ELABUTL-125]
+        : Undriven bits of signal 'prime_data_reg[19]' in module 'prime_number_SRAM_DATA_WIDTH40' in file './RTL/rtl/prime_number.v' on line 1038, column 25, hid = 0.
+Info    : Done Elaborating Design. [ELAB-3]
+        : Done elaborating 'top'.
+Warning : Black-boxes are represented as unresolved references in the design. [TUI-273]
+        : Cannot resolve reference to 'IOBUF'.
+        : Run check_design to get all unresolved instance. To resolve the reference, either load a technology library containing the cell by appending to the 'library' attribute, or read in the hdl file containing the module before performing elaboration. As the design is incomplete, synthesis results may not correspond to the entire design.
+Checking for analog nets...
+Check completed for analog nets.
+Starting remove undriven muxes [v2.0] (stage: post_elab, startdef: top, recur: true)
+Completed remove undriven muxes (accepts: 63, rejects: 0, runtime: 0.006s)
+Starting remove undriven datapath [v1.0] (stage: post_elab, startdef: top, recur: true)
+Completed remove undriven datapath (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting clip mux common data inputs [v1.0] (stage: post_elab, startdef: top, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip the non-user hierarchies [v2.0] (stage: post_elab, startdef: top, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting constant mux bdd optimization [v1.0] (stage: post_elab, startdef: top, recur: true)
+Rejected mux_prime_data_reg[prime_num]_1038_25 : has multidriven pins.
+
+Completed constant mux bdd optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Checking for source RTL...
+Check completed for source RTL.
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+
+
+ 	 Check Design Report (c)
+	 ------------------- 
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+design 'top' has the following unresolved references
+hinst:top/genblk1[39].IOBUF_inst
+hinst:top/genblk1[38].IOBUF_inst
+hinst:top/genblk1[37].IOBUF_inst
+hinst:top/genblk1[36].IOBUF_inst
+hinst:top/genblk1[35].IOBUF_inst
+hinst:top/genblk1[34].IOBUF_inst
+hinst:top/genblk1[33].IOBUF_inst
+hinst:top/genblk1[32].IOBUF_inst
+hinst:top/genblk1[31].IOBUF_inst
+hinst:top/genblk1[30].IOBUF_inst
+hinst:top/genblk1[29].IOBUF_inst
+hinst:top/genblk1[28].IOBUF_inst
+hinst:top/genblk1[27].IOBUF_inst
+hinst:top/genblk1[26].IOBUF_inst
+hinst:top/genblk1[25].IOBUF_inst
+hinst:top/genblk1[24].IOBUF_inst
+hinst:top/genblk1[23].IOBUF_inst
+hinst:top/genblk1[22].IOBUF_inst
+hinst:top/genblk1[21].IOBUF_inst
+hinst:top/genblk1[20].IOBUF_inst
+hinst:top/genblk1[19].IOBUF_inst
+hinst:top/genblk1[18].IOBUF_inst
+hinst:top/genblk1[17].IOBUF_inst
+hinst:top/genblk1[16].IOBUF_inst
+hinst:top/genblk1[15].IOBUF_inst
+hinst:top/genblk1[14].IOBUF_inst
+hinst:top/genblk1[13].IOBUF_inst
+hinst:top/genblk1[12].IOBUF_inst
+hinst:top/genblk1[11].IOBUF_inst
+hinst:top/genblk1[10].IOBUF_inst
+hinst:top/genblk1[9].IOBUF_inst
+hinst:top/genblk1[8].IOBUF_inst
+hinst:top/genblk1[7].IOBUF_inst
+hinst:top/genblk1[6].IOBUF_inst
+hinst:top/genblk1[5].IOBUF_inst
+hinst:top/genblk1[4].IOBUF_inst
+hinst:top/genblk1[3].IOBUF_inst
+hinst:top/genblk1[2].IOBUF_inst
+hinst:top/genblk1[1].IOBUF_inst
+hinst:top/genblk1[0].IOBUF_inst
+Total number of unresolved references in design 'top' : 40
+
+No empty modules in design 'top'
+
+  Done Checking the design.
+Warning : Could not find requested search value. [SDC-208] [get_ports]
+        : The 'get_ports' command  cannot find any ports named 'ext_clk_200M'
+        : Use get_* commands to find the objects along with a wild card entry in the name of the object to check if the object is existing with different naming style.
+    找到时钟端口: ext_clk_200M
+Warning : Could not find requested search value. [SDC-208] [get_ports]
+        : The 'get_ports' command  cannot find any ports named 'ext_clk_175M'
+    找到时钟端口: ext_clk_175M
+Warning : Could not find requested search value. [SDC-208] [get_ports]
+        : The 'get_ports' command  cannot find any ports named 'ext_clk_218M'
+    找到时钟端口: ext_clk_218M
+  使用固定时钟频率进行综合...
+    设置  为 100MHz (默认)
+Error   : A required object parameter could not be found. [TUI-61] [parse_options]
+        : An object of type 'port|pin|hpin' named '' could not be found.
+        : Check to make sure that the object exists and is of the correct type.  The 'what_is' command can be used to determine the type of an object.
+
+Usage: create_clock [-add] [-name <string>] [-comment <string>] [-domain <string>] -period <float> [-waveform <float>+]
+           [-apply_inverted <port|pin|hpin>+] [<port|pin|hpin>+]
+
+    [-add]:
+        should the sources add or overwrite 
+    [-name <string>]:
+        name of the clock 
+    [-comment <string>]:
+        comment to be tagged with this command 
+    [-domain <string>]:
+        name of the clock domain for the clock 
+    -period <float>:
+        clock period 
+    [-waveform <float>+]:
+        waveform string 
+    [-apply_inverted <port|pin|hpin>+]:
+        sources of the clock that are inverted 
+    [<port|pin|hpin>+]:
+        sources that are not inverted 
+#@ End verbose source ./run_synthesis.tcl
+
+Encountered problems processing file: run_synthesis.tcl
+WARNING: This version of the tool is 1692 days old.
+@genus:root: 2> exit
+Normal exit.

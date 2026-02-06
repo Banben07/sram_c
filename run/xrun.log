@@ -1,0 +1,73 @@
+xrun(64): 23.09-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.09-s007: Started on Jul 31, 2025 at 16:05:46 CST
+xrun
+	-R
+	-input debug_wave.tcl
+Loading snapshot worklib.top_tb:v .................... Done
+xcelium> source /opt/cadence/xceliummain23.09/tools/xcelium/files/xmsimrc
+xcelium> # Enhanced debug wave script for reset signal X-state analysis
+xcelium> ida_database -open -name=reset_debug.db
+xcelium> 
+xcelium> # Enable X-state propagation tracking
+xcelium> ida_probe -log -x_propagation
+xmsim: *E,IDAIL2: Unknown attribute or illegal value for "-x_propagation".
+xcelium> 
+xcelium> # Probe specific reset-related signals
+xcelium> ida_probe -create -name reset_signals \
+>   top_tb.ext_rst_n \
+>   top_tb.uut.rst_n_buf1 \
+>   top_tb.uut.rst_n_buf2 \
+>   top_tb.uut.rst_n_buf3 \
+>   top_tb.uut.uut_sram_controller.sram_addr_w \
+>   top_tb.uut.uut_sram_controller.sram_addr_r \
+>   top_tb.uut.uut_timing.cstate \
+>   top_tb.uut.uut_timing.cstate_reg
+xmsim: *E,IDAIL2: Unknown attribute or illegal value for "-create".
+xcelium> 
+xcelium> # Probe all HDL signals for comprehensive analysis
+xcelium> ida_probe -wave -wave_probe_args=" -all -depth all -memories -packed 0 -unpacked 0 -tasks"
+database -open reset_debug.db/reset_debug.shm 
+Created SHM database reset_debug.db/reset_debug.shm
+
+database -setdefault reset_debug.db/reset_debug.shm
+reset_debug.db/reset_debug.shm is set as default SHM database
+
+probe  -all -depth all -memories -packed 0 -unpacked 0 -tasks -emptyok
+xmsim: *W,PRHOPT: The design contains optimized signals. To improve simulation performance these signals are excluded.
+Created probe 1
+
+xcelium> 
+xcelium> # Set up X-state breakpoints
+xcelium> ida_break -create -name x_on_reset -condition {top_tb.ext_rst_n === 1'bx}
+xmsim: *E,TCLERR: invalid command name "ida_break".
+xcelium> ida_break -create -name x_on_addr -condition {top_tb.uut.uut_sram_controller.sram_addr_w === {19{1'bx}}}
+xmsim: *E,TCLERR: invalid command name "ida_break".
+xcelium> 
+xcelium> # Add specific monitors for reset signal transitions
+xcelium> ida_monitor -create -name reset_monitor -signal top_tb.ext_rst_n -event change
+xmsim: *E,TCLERR: invalid command name "ida_monitor".
+xcelium> ida_monitor -create -name addr_monitor -signal top_tb.uut.uut_sram_controller.sram_addr_w -event change
+xmsim: *E,TCLERR: invalid command name "ida_monitor".
+xcelium> 
+xcelium> # Start simulation
+xcelium> run 100ns
+Ran until 100 NS + 0
+xcelium> 
+xcelium> # Stop and analyze if X-states are detected
+xcelium> ida_analysis -x_state_report
+xmsim: *E,TCLERR: invalid command name "ida_analysis".
+xcelium> 
+xcelium> echo "=== Reset Debug Analysis ==="
+=== Reset Debug Analysis ===
+xcelium> echo "Use 'ida_gui' to open Indago for detailed X-state analysis"
+Use 'ida_gui' to open Indago for detailed X-state analysis
+xcelium> echo "Breakpoints set for X-state detection on reset and address signals"
+Breakpoints set for X-state detection on reset and address signals
+xcelium> echo "Run 'ida_analysis -x_state_trace' for X-state propagation trace"
+Run 'ida_analysis -x_state_trace' for X-state propagation trace
+xcelium> 
+xcelium> run
+Simulation complete via $finish(1) at time 35001910 NS + 0
+../tb/tb.v:222     #1300 $finish;
+xcelium> exit
+TOOL:	xrun(64)	23.09-s007: Exiting on Jul 31, 2025 at 16:05:52 CST  (total: 00:00:06)

@@ -1,0 +1,8 @@
+21:22:45:2245 [important] [FelixStartLevel] WARN  - got the following for key values in msg_destination_files: 1
+21:22:45:2245 [important] [FelixStartLevel] WARN  - Dest File: key=1 val=stdout, shortName: stdout
+21:22:46:2246 [important] [Indago DAC notify callback receiver] WARN  - Got dakNotify_State_Exit event with data: why user
+21:22:46:2246 [important] [FelixStartLevel] INFO  - xmsim gcc version is 9.3.0
+21:22:46:2246 [important] [FelixStartLevel] INFO  - indago gcc version is 9.3.0
+21:22:46:2246 [com.cadence.smartlog.bl.common.SLUtils] [TangoTaskManager-9] INFO  - query: 
+21:22:49:2249 [important] [TangoTaskManager-4] INFO  - ScriptingActivator while loop has finished
+21:22:49:2249 [com.cadence.smartlog.bl.common.SLUtils] [TangoTaskManager-3] INFO  - query: 
